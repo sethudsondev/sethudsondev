@@ -10,7 +10,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;Junior+Cybersecurity+Analyst;Data+Analysis+%7C+AI+%26+LLMs;SCRUM+%7C+Agile+Delivery)](https://git.io/typing-svg)
 
-Goiânia, GO — Brazil · CS undergrad (UNIGRANDE, 2027) · 3+ years at SIRTEC Sistemas Elétricos
+Goiânia, GO — Brazil · Technical Assistant at Radix · Systems Analysis & Development student (UNIGRANDE, 2027) · Remote | Hybrid | On-site
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sethudson/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=vercel&logoColor=white)](https://sethudson.vercel.app)
@@ -23,11 +23,11 @@ Goiânia, GO — Brazil · CS undergrad (UNIGRANDE, 2027) · 3+ years at SIRTEC 
 
 ## About
 
-I got into tech wanting to understand how things work under the hood — and never stopped. Today I study **Systems Analysis & Development** at UNIGRANDE — 4th semester, GPA **9.05/10**, 51% of the course done — with **700+ hours** of certified training across web development, Python, databases, cybersecurity and AI.
+I got into tech wanting to understand how things work under the hood — and never stopped. Today I study **Systems Analysis & Development** at UNIGRANDE — pre-enrolled in the 5th semester, GPA **9.05/10**, 51% of the course done — with **700+ hours** of certified training across web development, Python, databases, cybersecurity and AI.
 
-For **three-plus years** I've been on the monitoring team at **SIRTEC Sistemas Elétricos** — watching systems in real time, responding to incidents, writing technical reports and running enterprise platforms (**Protheus/TOTVS**, **SOC Unimed**) for operations across four Brazilian states. That job taught me two things I carry into my code: staying calm under pressure — and catching the detail everyone else misses.
+I'm now a **Technical Assistant at Radix Engenharia e Desenvolvimento de Software** and part of the **Programa Effective** (Grupo Fartura de Hortifrut). Before that, I spent **four-plus years** at **SIRTEC Sistemas Elétricos**, handling occupational health certificates, **Protheus/TOTVS**, **SOC Unimed** (an occupational health system), GPM monitoring and technical reports. I'm also taking two postgraduate programs at UNIGRANDE: **Software Engineering & Cloud Architecture** and **Full Stack Web Development**.
 
-Off the clock, I build — my own sensitive-data redaction tools, an open-source learning platform, chatbots on the **Anthropic API**. That's how studying turns into real skill.
+Outside working hours, I keep building my own projects and experimenting with the **Anthropic API**. That's how study becomes craft.
 
 I'm a **person with a disability**, and it shaped how I think about software: accessibility and inclusion aren't a finishing touch — they're the starting point. I'm now looking for my place in **web development, cybersecurity, information systems or data analysis**.
 
@@ -44,7 +44,7 @@ def purpose() -> str:
 
 **Languages** &nbsp;Python · JavaScript · HTML5 · CSS · SQL · Java (academic)
 **Data & BI** &nbsp;MySQL · PostgreSQL · SQLite · Power BI · Excel · SQL modeling & queries
-**Cybersecurity** &nbsp;Linux · Bash · Cisco NetAcad · SOC / incident analysis · Firewall & IPS · Defense in depth
+**Cybersecurity** &nbsp;Linux · Bash · Cisco NetAcad · Incident analysis · Firewall & IPS · Defense in depth
 **AI** &nbsp;Generative AI · LLMs & agents · Anthropic API · TensorFlow · scikit-learn
 **Tools & Methods** &nbsp;Git & GitHub · VS Code · Figma · SCRUM / Agile · Protheus (TOTVS)
 
@@ -58,11 +58,7 @@ def purpose() -> str:
 
 | Project | Description | Stack |
 |---|---|---|
-| **[Personal Portfolio](https://sethudson.vercel.app)** | Single-file PWA with an integrated AI chatbot (Anthropic API), Service Worker and a custom design system | HTML · CSS · JS |
-| **MOSIC — CPF Mosaic** | In-browser sensitive-data redaction with OCR (Tesseract.js): national IDs, tax IDs, medical registration, dates, beneficiary codes | JavaScript · OCR |
-| **EduLivre** | Open-source e-learning platform — single HTML app with IndexedDB, quizzes, flashcards, global search and certificates | HTML · CSS · JS |
 | **MaxFilms** | Streaming platform — 200+ title catalog, configurable API, single-file PWA | HTML · CSS · JS |
-| **Luxury Baby SA** | Full web system: public site + supplier dashboard, production Kanban, inventory and dashboards | HTML · CSS · JS |
 
 > All repositories at **[github.com/sethudsondev](https://github.com/sethudsondev?tab=repositories)**
 
@@ -70,11 +66,18 @@ def purpose() -> str:
 
 ## Experience
 
-**Monitoring Assistant I** — SIRTEC Sistemas Elétricos Ltda. · Oct/2022 – Present
+**Technical Assistant** — Radix Engenharia e Desenvolvimento de Software · Dec/2026 – Present
+
+**Administrative Assistant, Programa Effective** — Grupo Fartura de Hortifrut S.A. · Oct/2026 – Present
+_Remote · 20h/week · Training: NURAP_
+
+- Inclusion and professional training program for people with disabilities
+
+**Monitoring Assistant I** — SIRTEC Sistemas Elétricos Ltda. · Oct/2022 – Dec/2026
 _Remote · ~22h/week · SMC / Occupational Safety unit_
 
-- Real-time monitoring of the **GPM** system, footage review and response to **security incidents**
-- Incident identification, analysis and **technical reporting** — a routine aligned with **SOC** operations
+- Real-time monitoring of the **GPM** system, footage review and incident response
+- Incident analysis and **technical reporting**
 - Control and management of occupational health records across multi-region operations (4 states); entries in **Protheus (TOTVS)** with compliance and traceability
 - Medical authorizations with **Unimed** and occupational-exam tracking in **SOC Unimed**
 - Work within the **Occupational Safety Engineering unit (SESMT)** · **Individual Performance Review: 85.79%**
@@ -83,8 +86,14 @@ _Remote · ~22h/week · SMC / Occupational Safety unit_
 
 ## Education & Certifications
 
-**Systems Analysis & Development (ADS)** — UNIGRANDE · Feb/2025 – 2027 · Distance learning · 4th semester
+**Systems Analysis & Development (ADS)** — UNIGRANDE · Feb/2025 – 2027 · Distance learning · pre-enrolled in the 5th semester
 GPA **9.05** · 1,020h of 2,000h (51%) · Completed: Databases, Software Engineering, OOP, Statistics, DB Implementation, Networks, Computer Architecture, Operating Systems, Programming · In progress (2026.2): OOP, Web Software, Software Testing, UX Design, Brazilian Sign Language
+
+**Postgraduate programs** — UNIGRANDE · Nov/2026 – Nov/2027 (expected), in progress
+- Software Engineering & Cloud Architecture
+- Full Stack Web Development
+
+**Radix University (Dec/2026)** — 18 courses · 53h15, including Leadership (20h), Beginner Full Stack Python (18h) and Generative AI Fundamentals (2h)
 
 **Computer Operator** — Instituto Federal Baiano · 2017 · 160h
 
